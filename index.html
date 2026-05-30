@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>የአቢ የኮርኩ የሊበኑ ገጽ</title>
+</head>
+<body style="font-family: sans-serif; margin: 20px; line-height: 1.6; background-color: #fcfcfc;">
+
+    <h1 style="color: #2c3e50; text-align: center;">እንኳን ወደ አቢ የኮርኩ የሊበኑ የቴክኖሎጂ ገጽ በደህና መጡ!</h1>
+    <p style="font-size: 18px; color: #34495e; text-align: center;">እዚህ ገጽ ላይ በየቀኑ አዳዲስ የቴክኖሎጂ እና የሳይበር ደህንነት ትምህርቶችን ያገኛሉ።</p>
+
+    <hr>
+
+    <div style="background-color: #ffffff; padding: 20px; border: 1px solid #ddd; border-radius: 8px; margin: 20px 0;">
+        <h2 style="color: #16a085;">🔥 የዛሬው ትምህርት፦ በፓይተን የራስን Port Scanner መስራት</h2>
+        <p>ልክ እንደ <b>Nmap</b> ያሉ ትልልቅ የሀኪንግ ቱሎች የአንድን ኮምፒውተር ክፍት ፖርት (Open Ports) የሚፈትሹት እንዴት እንደሆነ ያውቃሉ? እነሱ የሚጠቀሙት <b>Socket</b> የተባለውን የኔትወርክ ማገናኛ ዘዴ ነው።</p>
+        
+        <p>እስኪ በተርሙክስ ላይ የሚሰራ በጣም ቀላል የፓይተን ኮድ እንይ። ይህ ኮድ አንድ አይፒ አድራሻ ላይ ፖርት 80 ክፍት መሆኑን ያረጋግጣል፦</p>
+
+        <pre style="background-color: #2d3748; color: #fff; padding: 15px; border-radius: 5px; font-family: monospace; overflow-x: auto;">
+import socket
+
+s = socket.socket()
+try:
+    s.connect(("127.0.0.1", 80))
+    print("ፖርት 80 ክፍት ነው (Open)!")
+except:
+    print("ፖርት 80 ተዘግቷል (Closed)!")
+        </pre>
+
+        <p style="background-color: #fff3cd; padding: 10px; border-left: 5px solid #ffc107;">
+            <b>ማሳሰቢያ፦</b> ይህንን ኮድ ተርሙክስህ ላይ በ <code>.py</code> ፋይል አስቀምጠህ በፓይተን ብታስነሳው እውነተኛ ስራ ይሰራልሃል!
+        </p>
+    </div>
+
+    <hr>
+
+    <div style="background-color: #f8f9fa; padding: 25px; text-align: center; border: 2px dashed #bdc3c7; border-radius: 5px; margin: 20px 0;">
+        <h3 style="color: #e74c3c; margin-top: 0;">[ የጉግል ማስታወቂያ እዚህ ጋ ይታያል ]</h3>
+        <p style="color: #7f8c8d; font-size: 15px;">ይህንን አስተማሪ ጽሑፍ ለማንበብ ብዙ ሰዎች ወደ ዌብሳይትህ መምጣት ሲጀምሩ፣ ጉግል እዚህ ቦታ ላይ ማስታወቂያዎችን እየለጠፈ ይከፍልሃል።</p>
+    </div>
+
+</body>
+</html>
