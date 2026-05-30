@@ -6,44 +6,46 @@
 </head>
 <body style="font-family: sans-serif; margin: 20px; line-height: 1.6; background-color: #fcfcfc; color: #2c3e50;">
 
-    <h1 style="text-align: center;">እንኳን ወደ አቢ የኮርኩ የሊበኑ የቴክኖሎጂ ገጽ በደህና መጡ!</h1>
-    <p style="font-size: 18px; text-align: center; color: #34495e;">እዚህ ገጽ ላይ በየቀኑ አዳዲስ የቴክኖሎጂ እና የሳይበር ደህንነት ትምህርቶችን ያገኛሉ።</p>
+    <div style="text-align: center; margin-bottom: 30px;">
+        <img src="እዚህ ጋ ያንተን የፎቶ ሊንክ አጣብቅ" alt="የአቢ ፎቶ" style="width: 150px; height: 150px; border-radius: 50%; border: 4px solid #2980b9; object-fit: cover; background-color: #ddd;">
+        
+        <h1 style="margin-top: 10px; margin-bottom: 5px;">እንኳን ወደ አቢ የኮርኩ የሊበኑ የቴክኖሎጂ ገጽ በደህና መጡ!</h1>
+        <p style="font-size: 18px; color: #34495e; margin-top: 0;">እዚህ ገጽ ላይ በየቀኑ አዳዲስ የቴክኖሎጂ እና የሳይበር ደህንነት ትምህርቶችን ያገኛሉ።</p>
+    </div>
 
     <hr style="border: 0; height: 1px; background: #ddd; margin: 30px 0;">
 
-    <div style="background-color: #ffffff; padding: 20px; border: 1px solid #ddd; border-radius: 8px; margin-bottom: 20px;">
-        <h2 style="color: #16a085; margin-top: 0;">🔥 ትምህርት 1፦ በፓይተን የራስን Port Scanner መስራት</h2>
-        <p>ልክ እንደ <b>Nmap</b> ያሉ ትልልቅ የሀኪንግ ቱሎች የአንድን ኮምፒውተር ክፍት ፖርት (Open Ports) የሚፈትሹት እንዴት እንደሆነ ያውቃሉ? እነሱ የሚጠቀሙት <b>Socket</b> የተባለውን የኔትወርክ ማገናኛ ዘዴ ነው።</p>
+    <div style="background-color: #ffffff; padding: 20px; border: 1px solid #ddd; border-radius: 8px; margin-bottom: 30px;">
+        <h2 style="color: #2980b9; margin-top: 0;">🔥 የዛሬው ትምህርት፦ Seeker ቱልን በተርሙክስ ላይ እንዴት እንጭናለን?</h2>
+        <p><b>Seeker</b> በሳይበር ደህንነት ዓለም ውስጥ የማህበራዊ ምህንድስና (Social Engineering) ጥናቶችን ለማድረግ የሚያገለግል ድንቅ ቱል ነው። ይህ ቱል አንድን የሐሰት ሊንክ ለሰዎች በመላክ፣ ሊንኩን ሲነኩት የባለቤቱን ትክክለኛ የጂፒኤስ (GPS Location) መጋጠሚያ፣ የስልክ አይነት እና የኦፕሬቲንግ ሲስተም መረጃዎችን አውጥቶ ይሰጣል።</p>
         
-        <p>እስኪ በተርሙክስ ላይ የሚሰራ በጣም ቀላል የፓይተን ኮድ እንይ። ይህ ኮድ አንድ አይፒ አድራሻ ላይ ፖርት 80 ክፍት መሆኑን ያረጋግጣል፦</p>
+        <h3 style="color: #2c3e50;">🛠️ Seekerን በተርሙክስ ላይ ለመጫን የሚያስፈልጉ የ <code>pkg</code> ትዕዛዞች፦</h3>
+        <p>ተርሙክስዎን ከከፈቱ በኋላ የሚከተሉትን ትዕዛዞች አንድ በአንድ በቅደም ተከተል ያስገቡ፦</p>
 
-        <pre style="background-color: #2d3748; color: #fff; padding: 15px; border-radius: 5px; font-family: monospace; overflow-x: auto;">
-import socket
+        <pre style="background-color: #2d3748; color: #fff; padding: 15px; border-radius: 5px; font-family: monospace; overflow-x: auto; font-size: 14px;">
+# 1. መጀመሪያ ተርሙክስን አዲስ ማድረግ
+pkg update && pkg upgrade -y
 
-s = socket.socket()
-try:
-    s.connect(("127.0.0.1", 80))
-    print("ፖርት 80 ክፍት ነው (Open)!")
-except:
-    print("ፖርት 80 ተዘግቷል (Closed)!")
+# 2. ጊት እና ፓይተን መጫን
+pkg install git python -y
+
+# 3. የ Seeker ኮዶችን ከ GitHub ማውረድ
+git clone https://github.com/thewhiteh4t/seeker.git
+
+# 4. ወደ Seeker ፎልደር መግባት
+cd seeker
+
+# 5. የሚፈልጋቸውን ነገሮች መጫን
+pip install -r requirements.txt
+        </pre>
+
+        <h3 style="color: #2c3e50;">🚀 ቱሉን ለማስነሳት፦</h3>
+        <pre style="background-color: #2d3748; color: #fff; padding: 15px; border-radius: 5px; font-family: monospace; overflow-x: auto; font-size: 14px;">
+python seeker.py
         </pre>
 
         <p style="background-color: #fff3cd; padding: 10px; border-left: 5px solid #ffc107; margin-bottom: 0;">
-            <b>ማሳሰቢያ፦</b> ይህንን ኮድ ተርሙክስህ ላይ በ <code>.py</code> ፋይል አስቀምጠህ በፓይተን ብታስነሳው እውነተኛ ስራ ይሰራልሃል!
-        </p>
-    </div>
-
-    <div style="background-color: #ffffff; padding: 20px; border: 1px solid #ddd; border-radius: 8px; margin-bottom: 30px;">
-        <h2 style="color: #2980b9; margin-top: 0;">🛡️ ትምህርት 2፦ የSocial Engineering (የሰዎችን አእምሮ መฮክ ማድረግ) ምንድነው?</h2>
-        <p>በሳይበር ደህንነት ዓለም ውስጥ ትልቁ ድክመት የኮምፒውተር ሲስተሞች ሳይሆኑ <b>ሰዎች እራሳቸው</b> ናቸው። ሀከሮች ምንም አይነት ኮድ ሳይጽፉ፣ ሰዎችን በመዋሸትና በማታለል ብቻ የኢሜይል ወይም የፌስቡክ ፓስወርዳቸውን እንዲናገሩ የሚያደርጉበት ጥበብ <b>Social Engineering</b> ይባላል።</p>
-        
-        <h3 style="color: #c0392b;">⚠️ በብዛት የሚሰሩ የማታለያ ዘዴዎች (Phishing)፦</h3>
-        <ul>
-            <li><b>የሐሰት ሽልማት፦</b> "ቴሌግራም ላይ ባለ 5 አሃዝ ኮድ መጥቶልሃል ላክልንና የ 1000 ብር ካርድ ውሰድ" የሚሉ መልእክቶች።</li>
-            <li><b>የሐሰት የደህንነት ማስጠንቀቂያ፦</b> "የፌስቡክ አካውንትህ ሊዘጋ ስለሆነ አሁኑኑ እዚህ ሊንክ ላይ ገብተህ ፓስወርድህን ቀይር" የሚሉ የሐሰት ገጾች።</li>
-        </ul>
-        <p style="background-color: #d4edda; padding: 10px; border-left: 5px solid #28a745; margin-bottom: 0;">
-            <b>የደህንነት ምክር፦</b> ማንኛውንም ሊንክ ከመንካትህ በፊት የሊንኩን ስም (URL) በደንብ አስተውል! እንዲሁም ለሪሴት (Reset) የሚመጡ የኤስኤምኤስ (SMS) ኮዶችን ለሌላ ሰው በፍጹም አትስጥ።
+            <b>ማሳሰቢያ፦</b> ይህ ትምህርት የተዘጋጀው ለትምህርት እና ራስን ከሀከሮች ለመጠበቂያ እውቀት (Educational Purpose Only) ብቻ እንዲያገለግል ነው። በሰዎች ላይ ያለፍቃድ መጠቀም በህግ ያስጠይቃል!
         </p>
     </div>
 
@@ -51,7 +53,7 @@ except:
 
     <div style="background-color: #f8f9fa; padding: 20px; border: 1px solid #e2e8f0; border-radius: 8px;">
         <h3 style="margin-top: 0; color: #2d3748;">💬 የሃሳብና አስተያየት መስጫ</h3>
-        <p style="font-size: 14px; color: #718096;">ስለ ዛሬው ትምህርት ያለዎትን አስተያየት ወይም ጥያቄ ከታች ባለው ሳጥን ውስጥ ይጻፉልን፦</p>
+        <p style="font-size: 14px; color: #718096;">ስለ Seeker አጫጫን ትምህርት ያለዎትን አስተያየት ወይም ጥያቄ ከታች ባለው ሳጥን ውስጥ ይጻፉልን፦</p>
         
         <div id="cusdis_thread" 
           data-host="https://cusdis.com"
